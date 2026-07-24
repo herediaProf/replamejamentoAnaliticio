@@ -1,0 +1,35 @@
+# Python / Virtual Environment
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.sqlite3
+*.log
+local_settings.py
+media/
+staticfiles/
+
+# Frontend (Node / Vite / React)
+frontend/node_modules/
+frontend/dist/
+frontend/.venv/
+frontend/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Dados e Planilhas do Usuário (Para não versionar dados sensíveis de alunos)
+dados/*.csv
+dados/*.xlsx
+dados/*.xls

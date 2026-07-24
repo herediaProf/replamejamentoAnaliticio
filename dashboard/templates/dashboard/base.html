@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-br" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduAnalytica - Painel Pedagógico</title>
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- FontAwesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body class="bg-dark text-light">
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-body-tertiary border-bottom border-secondary mb-4"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold text-primary" href="#">
+          <i class="fa-solid fa-chart-line me-2"></i>EduAnalytica
+        </a>
+        <span class="navbar-text text-muted small">
+          Análise e Diagnóstico de Aprendizagem - EPT
+        </span>
+      </div>
+    </nav>
+
+    <div class="container-fluid px-4">{% block content %}{% endblock %}</div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    {% block scripts %}{% endblock %}
+  </body>
+</html>
